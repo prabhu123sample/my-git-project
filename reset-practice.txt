@@ -1,0 +1,4 @@
+learning git reset
+practising soft reset..
+practising mixed reset..
+practising hard reset..
